@@ -1,5 +1,5 @@
 {
- "at": "2026-11-22T01:19:01+00:00",
+ "at": "2026-11-29T02:04:49+00:00",
  "results": [
   {
    "url": "https://agriwelfare.gov.in",
@@ -86,7 +86,7 @@
    "url": "https://dpiit.gov.in",
    "status": 200,
    "final": "https://www.dpiit.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "commerce",
    "ministry": "Commerce and Industry (DPIIT)"
@@ -95,7 +95,7 @@
    "url": "https://dot.gov.in",
    "status": 200,
    "final": "https://www.dot.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "communications",
    "ministry": "Communications"
@@ -158,7 +158,7 @@
    "url": "https://www.mod.gov.in",
    "status": 200,
    "final": "https://www.mod.gov.in",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "defence",
    "ministry": "Defence"
@@ -167,7 +167,7 @@
    "url": "https://mdoner.gov.in",
    "status": 200,
    "final": "https://www.mdoner.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "doner",
    "ministry": "Development of North Eastern Region"
@@ -176,7 +176,7 @@
    "url": "https://moes.gov.in",
    "status": 200,
    "final": "https://www.moes.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "earth-sciences",
    "ministry": "Earth Sciences"
@@ -185,7 +185,7 @@
    "url": "https://www.education.gov.in",
    "status": 200,
    "final": "https://www.education.gov.in",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "education",
    "ministry": "Education"
@@ -230,7 +230,7 @@
    "url": "https://dahd.gov.in",
    "status": 200,
    "final": "https://www.dahd.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "fisheries",
    "ministry": "Fisheries, Animal Husbandry and Dairying"
@@ -239,7 +239,7 @@
    "url": "https://dof.gov.in",
    "status": 200,
    "final": "https://www.dof.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "fisheries",
    "ministry": "Fisheries, Animal Husbandry and Dairying (Dept of Fisheries)"
@@ -257,7 +257,7 @@
    "url": "https://www.mohfw.gov.in",
    "status": 200,
    "final": "https://www.mohfw.gov.in",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "health",
    "ministry": "Health and Family Welfare"
@@ -284,7 +284,7 @@
    "url": "https://mohua.gov.in",
    "status": 200,
    "final": "https://www.mohua.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "housing",
    "ministry": "Housing and Urban Affairs"
@@ -320,7 +320,7 @@
    "url": "https://labour.gov.in",
    "status": 200,
    "final": "https://www.labour.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "labour",
    "ministry": "Labour and Employment"
@@ -329,7 +329,7 @@
    "url": "https://lawmin.gov.in",
    "status": 200,
    "final": "https://www.lawmin.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "law",
    "ministry": "Law and Justice"
@@ -338,7 +338,7 @@
    "url": "https://msme.gov.in",
    "status": 200,
    "final": "https://www.msme.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "msme",
    "ministry": "Micro, Small and Medium Enterprises"
@@ -365,7 +365,7 @@
    "url": "https://mnre.gov.in",
    "status": 200,
    "final": "https://mnre.gov.in",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "mnre",
    "ministry": "New and Renewable Energy"
@@ -383,7 +383,7 @@
    "url": "https://mpa.gov.in",
    "status": 200,
    "final": "https://www.mpa.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "parliamentary-affairs",
    "ministry": "Parliamentary Affairs"
@@ -419,7 +419,7 @@
    "url": "https://powermin.gov.in",
    "status": 200,
    "final": "https://www.powermin.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "power",
    "ministry": "Power"
@@ -455,7 +455,7 @@
    "url": "https://dst.gov.in",
    "status": 200,
    "final": "https://www.dst.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "science-technology",
    "ministry": "Science and Technology"
@@ -474,7 +474,7 @@
    "url": "https://www.dsir.gov.in",
    "status": 200,
    "final": "https://www.dsir.gov.in",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "science-technology",
    "ministry": "Science and Technology (DSIR)"
@@ -537,7 +537,7 @@
    "url": "https://texmin.gov.in",
    "status": 200,
    "final": "https://www.texmin.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "textiles",
    "ministry": "Textiles"
@@ -546,7 +546,7 @@
    "url": "https://tourism.gov.in",
    "status": 200,
    "final": "https://www.tourism.gov.in/",
-   "title": null,
+   "title": "Home",
    "error": null,
    "id": "tourism",
    "ministry": "Tourism"
