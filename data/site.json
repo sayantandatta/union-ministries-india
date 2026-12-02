@@ -1,15 +1,28 @@
 {
  "schema": 1,
- "generated": "2026-12-01T09:56:04+00:00",
- "asOf": "2026-12-01",
+ "generated": "2026-12-02T16:48:03+00:00",
+ "asOf": "2026-12-02",
  "source": "https://en.wikipedia.org/wiki/Third_Modi_ministry",
  "status": {
   "ok": true,
   "messages": [],
   "review": [],
-  "wikipediaRevision": 1387762787
+  "wikipediaRevision": 1389079648,
+  "changed": 3
  },
  "changes": [
+  {
+   "date": "2026-12-02",
+   "text": "B. L. Verma left the Council of Ministers."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Consumer Affairs, Food and Public Distribution: B. L. Verma no longer Minister of State."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Social Justice and Empowerment: B. L. Verma no longer Minister of State."
+  },
   {
    "date": "2026-10-13",
    "text": "L. Murugan resigned as Minister of State for Information & Broadcasting and Parliamentary Affairs."
@@ -1495,40 +1508,6 @@
     "https://www.wikidata.org/wiki/Q4813289"
    ]
   },
-  "blverma": {
-   "n": "B. L. Verma",
-   "r": "MoS",
-   "extra": null,
-   "qid": "Q104178808",
-   "wiki": "Banwari Lal Verma",
-   "dob": "1961-08-07",
-   "pob": "Ujhani, Badaun district, Uttar Pradesh",
-   "email": null,
-   "house": "Rajya Sabha – Uttar Pradesh",
-   "residence": "4, Pandit Uma Shankar Dikshit Marg, Chanakyapuri, New Delhi 110011",
-   "assets": {
-    "total": "Rs 2,72,55,192 (approx 2.7 crore)",
-    "election": "Rajya Sabha 2020 (Uttar Pradesh)",
-    "url": "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=894"
-   },
-   "social": {
-    "x": "blvermaup"
-   },
-   "photo": {
-    "file": "photos/Q104178808-d791e993a5.jpg",
-    "credit": "Prime Minister's Office",
-    "license": "GODL-India",
-    "page": "https://commons.wikimedia.org/wiki/File:B._L._Verma_with_PM_Modi_2021_(cropped).jpg"
-   },
-   "sources": [
-    "https://en.wikipedia.org/wiki/Banwari_Lal_Verma",
-    "https://www.wikidata.org/wiki/Q104178808",
-    "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=894",
-    "https://pmindia.gov.in/wp-content/uploads/2024/08/Sh.-B.-L.-Verma-.pdf",
-    "https://x.com/blvermaup",
-    "https://www.wikidata.org/wiki/Q104178808"
-   ]
-  },
   "rnthakur": {
    "n": "Ram Nath Thakur",
    "r": "MoS",
@@ -2677,7 +2656,6 @@
    "lead": "joshi",
    "charge": "Cabinet",
    "mos": [
-    "blverma",
     "nimuben"
    ],
    "note": null,
@@ -4039,8 +4017,7 @@
    "lead": "virendra",
    "charge": "Cabinet",
    "mos": [
-    "athawale",
-    "blverma"
+    "athawale"
    ],
    "note": null,
    "budget": {

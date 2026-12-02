@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "lock": false,
  "source": "https://en.wikipedia.org/wiki/Third_Modi_ministry",
  "people": {
@@ -407,17 +407,6 @@
    "qid": "Q4813289",
    "wikiResolved": "Ramdas Athawale"
   },
-  "blverma": {
-   "n": "B. L. Verma",
-   "r": "MoS",
-   "wiki": "Banwari Lal Verma",
-   "wikiAlt": [
-    "B. L. Verma"
-   ],
-   "extra": null,
-   "qid": "Q104178808",
-   "wikiResolved": "Banwari Lal Verma"
-  },
   "rnthakur": {
    "n": "Ram Nath Thakur",
    "r": "MoS",
@@ -707,7 +696,6 @@
    "lead": "joshi",
    "charge": "Cabinet",
    "mos": [
-    "blverma",
     "nimuben"
    ],
    "note": null
@@ -1004,8 +992,7 @@
    "lead": "virendra",
    "charge": "Cabinet",
    "mos": [
-    "athawale",
-    "blverma"
+    "athawale"
    ],
    "note": null
   },
