@@ -1,14 +1,13 @@
 {
  "schema": 1,
- "generated": "2026-12-02T16:48:03+00:00",
- "asOf": "2026-12-02",
+ "generated": "2026-12-03T20:59:39+00:00",
+ "asOf": "2026-12-04",
  "source": "https://en.wikipedia.org/wiki/Third_Modi_ministry",
  "status": {
   "ok": true,
   "messages": [],
   "review": [],
-  "wikipediaRevision": 1389079648,
-  "changed": 3
+  "wikipediaRevision": 1389258384
  },
  "changes": [
   {
