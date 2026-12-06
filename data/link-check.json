@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T02:21:10+00:00",
+ "at": "2026-12-06T15:33:04+00:00",
  "results": [
   {
    "url": "https://agriwelfare.gov.in",
@@ -12,10 +12,11 @@
   },
   {
    "url": "https://dare.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+   "status": 200,
+   "final": "https://dare.gov.in",
+   "title": "कृषि अनुसंधान एवं शिक्षा विभाग | कृषि एवं किसान कल्याण मंत्रालय | भारत सरकार",
+   "error": null,
+   "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "agriculture",
    "ministry": "Agriculture and Farmers Welfare (Agricultural Research & Education (DARE))"
   },
@@ -102,19 +103,20 @@
   },
   {
    "url": "https://www.indiapost.gov.in",
-   "status": 503,
-   "final": null,
-   "title": null,
-   "error": "HTTP 503",
+   "status": 200,
+   "final": "https://www.indiapost.gov.in",
+   "title": "India Post",
+   "error": null,
    "id": "communications",
    "ministry": "Communications (Dept of Posts)"
   },
   {
    "url": "https://doca.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+   "status": 200,
+   "final": "https://doca.gov.in",
+   "title": "Consumer Interactive Zone | Jago Grahak Jago",
+   "error": null,
+   "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "consumer-affairs",
    "ministry": "Consumer Affairs, Food and Public Distribution"
   },
@@ -129,10 +131,11 @@
   },
   {
    "url": "https://www.cooperation.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)",
+   "status": 200,
+   "final": "https://www.cooperation.gov.in",
+   "title": "Home Page | Ministry of Cooperation",
+   "error": null,
+   "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "cooperation",
    "ministry": "Co-operation"
   },
@@ -210,10 +213,10 @@
   },
   {
    "url": "https://www.mea.gov.in",
-   "status": 403,
-   "final": null,
-   "title": null,
-   "error": "HTTP 403",
+   "status": 200,
+   "final": "https://www.mea.gov.in",
+   "title": "Home | Ministry of External Affairs , Government of India",
+   "error": null,
    "id": "external-affairs",
    "ministry": "External Affairs"
   },
@@ -246,10 +249,11 @@
   },
   {
    "url": "https://www.mofpi.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+   "status": 200,
+   "final": "https://www.mofpi.gov.in",
+   "title": "Ministry of Food Processing Industries | Government of India",
+   "error": null,
+   "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "food-processing",
    "ministry": "Food Processing Industries"
   },
@@ -553,28 +557,31 @@
   },
   {
    "url": "https://tribal.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+   "status": 200,
+   "final": "https://tribal.gov.in",
+   "title": "Ministry of Tribal Affairs | Government of India",
+   "error": null,
+   "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "tribal-affairs",
    "ministry": "Tribal Affairs"
   },
   {
    "url": "https://wcd.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+   "status": 200,
+   "final": "https://wcd.gov.in",
+   "title": "Home | Ministry of Women and Child Development",
+   "error": null,
+   "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "women-child",
    "ministry": "Women and Child Development"
   },
   {
    "url": "https://yas.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+   "status": 200,
+   "final": "https://yas.gov.in",
+   "title": "Home | Ministry of Youth Affairs & Sports",
+   "error": null,
+   "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "youth-sports",
    "ministry": "Youth Affairs and Sports"
   },
