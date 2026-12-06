@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:33:04+00:00",
+ "at": "2026-12-06T15:34:26+00:00",
  "results": [
   {
    "url": "https://agriwelfare.gov.in",
@@ -213,10 +213,10 @@
   },
   {
    "url": "https://www.mea.gov.in",
-   "status": 200,
-   "final": "https://www.mea.gov.in",
-   "title": "Home | Ministry of External Affairs , Government of India",
-   "error": null,
+   "status": 403,
+   "final": null,
+   "title": null,
+   "error": "HTTP 403",
    "id": "external-affairs",
    "ministry": "External Affairs"
   },
