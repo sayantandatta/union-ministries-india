@@ -1,26 +1,20 @@
 {
  "schema": 1,
- "generated": "2026-12-06T02:20:25+00:00",
+ "generated": "2026-12-06T15:31:57+00:00",
  "asOf": "2026-12-06",
  "source": "https://en.wikipedia.org/wiki/Third_Modi_ministry",
  "status": {
   "ok": true,
-  "messages": [],
-  "review": [],
-  "wikipediaRevision": 1389258384
+  "messages": []
  },
  "changes": [
   {
-   "date": "2026-12-02",
-   "text": "B. L. Verma left the Council of Ministers."
+   "date": "2026-11-30",
+   "text": "B. L. Verma resigned as Minister of State for Consumer Affairs, Food and Public Distribution and for Social Justice and Empowerment, after his Rajya Sabha term ended on 25 November."
   },
   {
-   "date": "2026-12-02",
-   "text": "Consumer Affairs, Food and Public Distribution: B. L. Verma no longer Minister of State."
-  },
-  {
-   "date": "2026-12-02",
-   "text": "Social Justice and Empowerment: B. L. Verma no longer Minister of State."
+   "date": "2026-11-17",
+   "text": "Hardeep Singh Puri took oath as a Rajya Sabha member from Madhya Pradesh, keeping his place as Minister of Petroleum and Natural Gas."
   },
   {
    "date": "2026-10-13",
@@ -918,12 +912,12 @@
    "dob": "1952-02-15",
    "pob": "Amritsar, Punjab",
    "email": "hardeep.spuri@sansad.nic.in",
-   "house": "Rajya Sabha – Uttar Pradesh",
+   "house": "Rajya Sabha – Madhya Pradesh",
    "residence": "6, Akbar Road, New Delhi",
    "assets": {
-    "total": "Rs 26,12,84,244 (approx 26.1 crore)",
-    "election": "Rajya Sabha 2020 (Uttar Pradesh, 2020-2026)",
-    "url": "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=897"
+    "total": "Rs 46.2 crore (self Rs 26.54 crore, spouse Rs 19.66 crore), plus spouse's foreign holdings of US$290,658 and CHF 3 million",
+    "election": "Rajya Sabha by-election 2026 (Madhya Pradesh)",
+    "url": "https://www.deccanchronicle.com/nation/mp-union-minister-puri-files-rs-nomination-from-mp-declares-assets-worth-rs-26-crore-2000643"
    },
    "social": {
     "facebook": "HardeepSPuri",
@@ -939,6 +933,9 @@
    "sources": [
     "https://www.opensanctions.org/entities/Q5655835/",
     "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=897",
+    "https://newsonair.gov.in/union-minister-hardeep-singh-puri-elected-unopposed-to-rajya-sabha-after-rival-nominations-rejected/",
+    "https://ddindia.co.in/2026/11/hardeep-singh-puri-takes-oath-as-rajya-sabha-member-from-mp/",
+    "https://www.deccanchronicle.com/nation/mp-union-minister-puri-files-rs-nomination-from-mp-declares-assets-worth-rs-26-crore-2000643",
     "https://www.wikidata.org/wiki/Q5655835"
    ]
   },
@@ -1482,9 +1479,9 @@
    "house": "Rajya Sabha – Maharashtra",
    "residence": "11, Safdarjung Road, New Delhi 110011",
    "assets": {
-    "total": "Rs 6,80,13,776 (approx 6.8 crore)",
-    "election": "Rajya Sabha 2020 (Maharashtra)",
-    "url": "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=809"
+    "total": "Rs 9,91,66,882 (approx 9.9 crore)",
+    "election": "Rajya Sabha 2026 (Maharashtra), as analysed by ADR",
+    "url": "https://www.adrindia.org/sites/default/files/Analysis_of_Criminal_Background_Financial_Education_Gender_and_other_details_of_Sitting_Rajya_Sabha_MPs_March2026_Eng_0.pdf"
    },
    "social": {
     "facebook": "ramdasathawale",
@@ -1519,9 +1516,9 @@
    "house": "Rajya Sabha – Bihar",
    "residence": "301, Swarna Jayanti Sadan Deluxe, Dr. B.D. Marg, New Delhi 110001",
    "assets": {
-    "total": "Rs 3,95,93,754 (approx 3.96 crore)",
-    "election": "Rajya Sabha 2020 (Bihar)",
-    "url": "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=854"
+    "total": "Rs 3,12,01,663 (approx 3.1 crore)",
+    "election": "Rajya Sabha 2026 (Bihar), as analysed by ADR",
+    "url": "https://www.adrindia.org/sites/default/files/Analysis_of_Criminal_Background_Financial_Education_Gender_and_other_details_of_Sitting_Rajya_Sabha_MPs_March2026_Eng_0.pdf"
    },
    "social": {
     "x": "RNK_Thakur"

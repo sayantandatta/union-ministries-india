@@ -858,12 +858,14 @@ def refresh_photos(people, wd, old_site):
 BROWSER_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 UnionMinistriesIndia-linkcheck"
 
 
-def check_url(url):
+def check_url(url, insecure=False):
     """Open a page the way a browser would. Returns {status, final, title, error}."""
+    import ssl
     out = {"url": url, "status": None, "final": None, "title": None, "error": None}
     try:
         req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA, "Accept": "text/html,*/*;q=0.8", "Accept-Language": "en-IN,en;q=0.9"})
-        with urllib.request.urlopen(req, timeout=30) as r:
+        ctx = ssl._create_unverified_context() if insecure else None
+        with urllib.request.urlopen(req, timeout=30, context=ctx) as r:
             out["status"], out["final"] = r.status, r.geturl()
             body = r.read(400000).decode("utf-8", "replace")
             m = re.search(r"<title[^>]*>(.*?)</title>", body, re.S | re.I)
@@ -873,6 +875,12 @@ def check_url(url):
         out["status"], out["error"] = e.code, "HTTP %d" % e.code
     except Exception as e:
         out["error"] = str(getattr(e, "reason", e))[:160]
+        if "CERTIFICATE_VERIFY_FAILED" in out["error"] and not insecure:
+            # Many .gov.in sites send an incomplete certificate chain. Browsers fill the gap and open them;
+            # Python doesn't. Retry without verification only to learn whether the page exists.
+            again = check_url(url, insecure=True)
+            again["certNote"] = "Incomplete security certificate chain; browsers normally open it"
+            return again
     return out
 
 
@@ -1064,6 +1072,12 @@ def main():
     if old_site and {k: v for k, v in old_site.items() if k != "generated"} == {k: v for k, v in site.items() if k != "generated"}:
         site["generated"] = old_site["generated"]          # nothing changed: keep the date so browsers don't re-download
     save("site.json", site)
+    if not a.offline and photos and os.path.isdir(PHOTOS):
+        used = {p["photo"]["file"] for p in site["people"].values() if p.get("photo")}
+        for f in os.listdir(PHOTOS):
+            if "photos/" + f not in used:
+                os.remove(os.path.join(PHOTOS, f))
+                log("  removed unused photo %s" % f)
     write_page(site)
     log("Done: %d ministries, %d ministers, %d photos. %s" % (len(site["ministries"]), len(site["people"]),
         sum(1 for p in site["people"].values() if p.get("photo")), "OK" if status["ok"] else "Needs a look: " + " | ".join(status["messages"])))

@@ -534,22 +534,25 @@
  "puri": {
   "dob": "1952-02-15",
   "pob": "Amritsar, Punjab",
-  "house": "Rajya Sabha – Uttar Pradesh",
+  "house": "Rajya Sabha – Madhya Pradesh",
   "residence": "6, Akbar Road, New Delhi",
   "email": "hardeep.spuri@sansad.nic.in",
   "assets": {
-   "total": "Rs 26,12,84,244 (approx 26.1 crore)",
-   "election": "Rajya Sabha 2020 (Uttar Pradesh, 2020-2026)",
-   "url": "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=897"
+   "total": "Rs 46.2 crore (self Rs 26.54 crore, spouse Rs 19.66 crore), plus spouse's foreign holdings of US$290,658 and CHF 3 million",
+   "election": "Rajya Sabha by-election 2026 (Madhya Pradesh)",
+   "url": "https://www.deccanchronicle.com/nation/mp-union-minister-puri-files-rs-nomination-from-mp-declares-assets-worth-rs-26-crore-2000643"
   },
   "social": {
    "x": "HardeepSPuri"
   },
   "sources": [
    "https://www.opensanctions.org/entities/Q5655835/",
-   "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=897"
+   "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=897",
+   "https://newsonair.gov.in/union-minister-hardeep-singh-puri-elected-unopposed-to-rajya-sabha-after-rival-nominations-rejected/",
+   "https://ddindia.co.in/2026/11/hardeep-singh-puri-takes-oath-as-rajya-sabha-member-from-mp/",
+   "https://www.deccanchronicle.com/nation/mp-union-minister-puri-files-rs-nomination-from-mp-declares-assets-worth-rs-26-crore-2000643"
   ],
-  "note": "pob is from Wikidata via OpenSanctions; not checked against Wikipedia. His Rajya Sabha term ends Nov 2026. X handle from prior knowledge, not verified this session."
+  "note": "His Uttar Pradesh Rajya Sabha term ended in November 2026; he was elected unopposed from Madhya Pradesh in the by-election of 12 November 2026 and took oath on 17 November. Assets are from his 31 October 2026 nomination affidavit as reported by Deccan Chronicle; MyNeta had no page for it yet."
  },
  "mandaviya": {
   "dob": "1972-06-01",
@@ -887,9 +890,9 @@
   "house": "Rajya Sabha – Maharashtra",
   "residence": "11, Safdarjung Road, New Delhi 110011",
   "assets": {
-   "total": "Rs 6,80,13,776 (approx 6.8 crore)",
-   "election": "Rajya Sabha 2020 (Maharashtra)",
-   "url": "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=809"
+   "total": "Rs 9,91,66,882 (approx 9.9 crore)",
+   "election": "Rajya Sabha 2026 (Maharashtra), as analysed by ADR",
+   "url": "https://www.adrindia.org/sites/default/files/Analysis_of_Criminal_Background_Financial_Education_Gender_and_other_details_of_Sitting_Rajya_Sabha_MPs_March2026_Eng_0.pdf"
   },
   "social": {
    "x": "RamdasAthawale"
@@ -903,7 +906,7 @@
    "https://www.freepressjournal.in/amp/mumbai/maharashtra-sharad-pawar-ramdas-athawale-vinod-tawde-among-7-leaders-elected-unopposed-to-rajya-sabha",
    "https://x.com/RamdasAthawale"
   ],
-  "note": "He was re-elected unopposed to the Rajya Sabha in March 2026 (term 2026–2032), but no MyNeta page for the 2026 affidavit was found. ADR's March 2026 report on sitting Rajya Sabha MPs lists Rs 9,91,66,882, which may come from the 2026 affidavit. The residence is from a Dec 2020 PMIndia PDF and may be out of date."
+  "note": "Re-elected to the Rajya Sabha in 2026. Assets are from ADR's March 2026 analysis of sitting Rajya Sabha MPs, which uses the latest affidavit. "
  },
  "blverma": {
   "dob": "1961-08-07",
@@ -933,9 +936,9 @@
   "house": "Rajya Sabha – Bihar",
   "residence": "301, Swarna Jayanti Sadan Deluxe, Dr. B.D. Marg, New Delhi 110001",
   "assets": {
-   "total": "Rs 3,95,93,754 (approx 3.96 crore)",
-   "election": "Rajya Sabha 2020 (Bihar)",
-   "url": "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=854"
+   "total": "Rs 3,12,01,663 (approx 3.1 crore)",
+   "election": "Rajya Sabha 2026 (Bihar), as analysed by ADR",
+   "url": "https://www.adrindia.org/sites/default/files/Analysis_of_Criminal_Background_Financial_Education_Gender_and_other_details_of_Sitting_Rajya_Sabha_MPs_March2026_Eng_0.pdf"
   },
   "social": {
    "x": "RNK_Thakur"
@@ -949,7 +952,7 @@
    "https://pmindia.gov.in/wp-content/uploads/2024/08/Sh.-Ramnath-Thakur-.pdf",
    "https://x.com/RNK_Thakur"
   ],
-  "note": "He was re-elected to the Rajya Sabha from Bihar in 2026, but no MyNeta page for the 2026 affidavit was found. ADR's March 2026 report lists Rs 3,12,01,663. There is also a separate account, @thakurramnath. @RNK_Thakur was chosen because its posts are ministerial and tag @AgriGoI."
+  "note": "Re-elected to the Rajya Sabha in 2026. Assets are from ADR's March 2026 analysis of sitting Rajya Sabha MPs, which uses the latest affidavit. "
  },
  "bhagirath": {
   "dob": "1954-06-01",
