@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T15:48:02+00:00",
+ "at": "2026-12-13T09:07:25+00:00",
  "results": [
   {
    "url": "https://agriwelfare.gov.in",
@@ -12,10 +12,10 @@
   },
   {
    "url": "https://dare.gov.in",
-   "status": 200,
-   "final": "https://dare.gov.in",
-   "title": "कृषि अनुसंधान एवं शिक्षा विभाग | कृषि एवं किसान कल्याण मंत्रालय | भारत सरकार",
-   "error": null,
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "Remote end closed connection without response",
    "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "agriculture",
    "ministry": "Agriculture and Farmers Welfare (Agricultural Research & Education (DARE))"
@@ -113,8 +113,8 @@
   {
    "url": "https://doca.gov.in",
    "status": 200,
-   "final": "https://doca.gov.in",
-   "title": "Consumer Interactive Zone | Jago Grahak Jago",
+   "final": "https://consumeraffairs.gov.in/",
+   "title": "Home",
    "error": null,
    "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "consumer-affairs",
@@ -277,10 +277,10 @@
   },
   {
    "url": "https://www.mha.gov.in",
-   "status": 200,
-   "final": "https://www.mha.gov.in",
-   "title": "Home | Ministry of Home Affairs",
-   "error": null,
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "[Errno 104] Connection reset by peer",
    "id": "home",
    "ministry": "Home Affairs"
   },
@@ -322,10 +322,10 @@
   },
   {
    "url": "https://labour.gov.in",
-   "status": 200,
-   "final": "https://www.labour.gov.in/",
+   "status": null,
+   "final": null,
    "title": null,
-   "error": null,
+   "error": "Remote end closed connection without response",
    "id": "labour",
    "ministry": "Labour and Employment"
   },
@@ -439,10 +439,10 @@
   },
   {
    "url": "https://morth.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "timed out",
+   "status": 200,
+   "final": "https://morth.gov.in",
+   "title": "Ministry of Road Transport & Highways, Government Of India",
+   "error": null,
    "id": "road-transport",
    "ministry": "Road Transport and Highways"
   },
@@ -505,7 +505,7 @@
    "url": "https://socialjustice.gov.in",
    "status": 200,
    "final": "https://socialjustice.gov.in",
-   "title": "Nasha Mukt Bharat – Migration Alert",
+   "title": "Social Justice And Empowerment – Migration Alert",
    "error": null,
    "id": "social-justice",
    "ministry": "Social Justice and Empowerment"
