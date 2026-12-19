@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13T09:07:25+00:00",
+ "at": "2026-12-19T23:53:01+00:00",
  "results": [
   {
    "url": "https://agriwelfare.gov.in",
@@ -12,10 +12,10 @@
   },
   {
    "url": "https://dare.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "Remote end closed connection without response",
+   "status": 200,
+   "final": "https://dare.gov.in",
+   "title": "कृषि अनुसंधान एवं शिक्षा विभाग | कृषि एवं किसान कल्याण मंत्रालय | भारत सरकार",
+   "error": null,
    "certNote": "Incomplete security certificate chain; browsers normally open it",
    "id": "agriculture",
    "ministry": "Agriculture and Farmers Welfare (Agricultural Research & Education (DARE))"
@@ -277,10 +277,10 @@
   },
   {
    "url": "https://www.mha.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "[Errno 104] Connection reset by peer",
+   "status": 200,
+   "final": "https://www.mha.gov.in",
+   "title": "Home | Ministry of Home Affairs",
+   "error": null,
    "id": "home",
    "ministry": "Home Affairs"
   },
@@ -295,10 +295,10 @@
   },
   {
    "url": "https://mib.gov.in",
-   "status": 200,
-   "final": "https://mib.gov.in",
-   "title": "मुख्य पृष्ठ | Ministry of Information and Broadcasting",
-   "error": null,
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "The read operation timed out",
    "id": "information-broadcasting",
    "ministry": "Information and Broadcasting"
   },
@@ -322,10 +322,10 @@
   },
   {
    "url": "https://labour.gov.in",
-   "status": null,
-   "final": null,
+   "status": 200,
+   "final": "https://www.labour.gov.in/",
    "title": null,
-   "error": "Remote end closed connection without response",
+   "error": null,
    "id": "labour",
    "ministry": "Labour and Employment"
   },
@@ -404,8 +404,8 @@
   {
    "url": "https://mopng.gov.in",
    "status": 200,
-   "final": "https://mopng.gov.in/hi",
-   "title": "Home | पेट्रोलियम और प्राकृतिक गैस मंत्रालय | Government of India",
+   "final": "https://mopng.gov.in",
+   "title": "Ministry of Petroleum and Natural Gas | Government of India",
    "error": null,
    "id": "petroleum",
    "ministry": "Petroleum and Natural Gas"
@@ -485,10 +485,10 @@
   },
   {
    "url": "https://shipmin.gov.in",
-   "status": 200,
-   "final": "https://shipmin.gov.in",
-   "title": "Homepage | Ministry of Ports, Shipping and Waterways",
-   "error": null,
+   "status": null,
+   "final": null,
+   "title": null,
+   "error": "timed out",
    "id": "ports-shipping",
    "ministry": "Ports, Shipping and Waterways"
   },
