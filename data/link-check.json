@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T23:53:01+00:00",
+ "at": "2026-12-27T00:47:11+00:00",
  "results": [
   {
    "url": "https://agriwelfare.gov.in",
@@ -295,10 +295,10 @@
   },
   {
    "url": "https://mib.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "The read operation timed out",
+   "status": 200,
+   "final": "https://mib.gov.in",
+   "title": "मुख्य पृष्ठ | Ministry of Information and Broadcasting",
+   "error": null,
    "id": "information-broadcasting",
    "ministry": "Information and Broadcasting"
   },
@@ -485,10 +485,10 @@
   },
   {
    "url": "https://shipmin.gov.in",
-   "status": null,
-   "final": null,
-   "title": null,
-   "error": "timed out",
+   "status": 200,
+   "final": "https://shipmin.gov.in",
+   "title": "Homepage | Ministry of Ports, Shipping and Waterways",
+   "error": null,
    "id": "ports-shipping",
    "ministry": "Ports, Shipping and Waterways"
   },
