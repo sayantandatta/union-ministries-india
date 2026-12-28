@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-27T00:46:21+00:00",
- "asOf": "2026-12-27",
+ "generated": "2026-12-28T01:04:26+00:00",
+ "asOf": "2026-12-28",
  "source": "https://en.wikipedia.org/wiki/Third_Modi_ministry",
  "status": {
   "ok": true,
@@ -729,8 +729,8 @@
     "url": "https://www.myneta.info/rajsab09aff/candidate.php?candidate_id=1067"
    },
    "social": {
-    "website": "http://www.ashwinivaishnaw.in",
-    "x": "AshwiniVaishnaw"
+    "x": "AshwiniVaishnaw",
+    "website": "http://www.ashwinivaishnaw.in"
    },
    "photo": {
     "file": "photos/Q75184694-32f7a28e6c.jpg",
